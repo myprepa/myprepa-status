@@ -93,7 +93,7 @@ sites:
     url: https://media.myprepa.org/studio/my-python-2027-short/main/cover.jpg?v=fff249e008f4
 
 status-website:
-  cname: status.myprepa.tn
+  baseUrl: /myprepa-status
   logoUrl: https://myprepa.tn/favicon.svg
   name: MyPrepa Status
   introTitle: "**MyPrepa.tn** uptime + incident history."
