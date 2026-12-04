@@ -85,6 +85,10 @@ sites:
     expectedStatusCodes:
       - 200
       - 307
+  # Studio publishing (added 2026-12-03): red when the API's sending or
+  # reminding job stopped for 20 min, or a post Buffer holds is an hour late.
+  - name: MyPrepa.org Studio publishing
+    url: https://api.myprepa.org/api/health/studio
   - name: MyPrepa.org Media (R2)
     url: https://media.myprepa.org/studio/my-python-2027-short/main/cover.jpg?v=fff249e008f4
 
