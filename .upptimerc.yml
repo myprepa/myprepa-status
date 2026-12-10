@@ -89,15 +89,45 @@ sites:
   # reminding job stopped for 20 min, or a post Buffer holds is an hour late.
   - name: MyPrepa.org Studio publishing
     url: https://api.myprepa.org/api/health/studio
+  # Media (R2): a small, permanent file of the studio's sound catalogue (3 KB).
+  # The previous target (a v3 cover deleted on 2026-11-17) answered 404 every
+  # day: never point this check at a campaign file, they get deleted.
   - name: MyPrepa.org Media (R2)
-    url: https://media.myprepa.org/studio/my-python-2027-short/main/cover.jpg?v=fff249e008f4
+    url: https://media.myprepa.org/studio/catalogue/sfx/kit-bong.m4a
+  # Added 2026-12-10: the consoles and services that had no check.
+  - name: MyPrepa.org Data
+    url: https://data.myprepa.org
+    expectedStatusCodes:
+      - 200
+      - 307
+  - name: MyPrepa.org Insights
+    url: https://insights.myprepa.org
+    expectedStatusCodes:
+      - 200
+      - 307
+  - name: MyPrepa.org Meeting
+    url: https://meeting.myprepa.org
+    expectedStatusCodes:
+      - 200
+      - 307
+  - name: MyPrepa.org Support
+    url: https://support.myprepa.org
+    expectedStatusCodes:
+      - 200
+      - 307
+  # Umami web analytics (self-hosted on VPS1).
+  - name: MyPrepa.org Stats
+    url: https://stats.myprepa.org
+  # LiveKit signalling for meeting.myprepa.org (answers 200 « OK » on /).
+  - name: MyPrepa.org RTC
+    url: https://rtc.myprepa.org
 
 status-website:
   cname: status.myprepa.tn
   logoUrl: https://myprepa.tn/favicon.svg
   name: MyPrepa Status
-  introTitle: "**MyPrepa.tn** uptime + incident history."
-  introMessage: Live status of the MyPrepa platform — web, API, admin, ops, agents, docs, teachers, insights, growth and CDN. Powered by GitHub Actions, no extra infra. Incidents and historical response times are public.
+  introTitle: "**My Prepa** (myprepa.tn + myprepa.org): uptime + incident history."
+  introMessage: Live status of My Prepa — myprepa.tn (web, API, consoles, CDN) and myprepa.org (web, API, every console, studio publishing, media, analytics, meeting voice). Powered by GitHub Actions, no extra infra. Incidents and historical response times are public.
   navbar:
     - title: Status
       href: /
