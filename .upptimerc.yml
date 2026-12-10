@@ -115,6 +115,11 @@ sites:
     expectedStatusCodes:
       - 200
       - 307
+  - name: MyPrepa.org Security
+    url: https://security.myprepa.org
+    expectedStatusCodes:
+      - 200
+      - 307
   # Umami web analytics (self-hosted on VPS1).
   - name: MyPrepa.org Stats
     url: https://stats.myprepa.org
