@@ -128,7 +128,7 @@ sites:
     url: https://rtc.myprepa.org
 
 status-website:
-  cname: status.myprepa.tn
+  baseUrl: /myprepa-status
   logoUrl: https://myprepa.tn/favicon.svg
   name: MyPrepa Status
   introTitle: "**My Prepa** (myprepa.tn + myprepa.org): uptime + incident history."
