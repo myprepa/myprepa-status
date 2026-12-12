@@ -65,8 +65,8 @@ sites:
     expectedStatusCodes:
       - 200
       - 307
-  - name: MyPrepa.org Bureau
-    url: https://bureau.myprepa.org
+  - name: MyPrepa.org Finance
+    url: https://finance.myprepa.org
     expectedStatusCodes:
       - 200
       - 307
