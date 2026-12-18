@@ -1,7 +1,7 @@
 url: https://api.myprepa.org/api/health/studio
-status: up
-code: 200
-responseTime: 518
-lastUpdated: 2026-12-18T12:27:23.916Z
+status: down
+code: 503
+responseTime: 545
+lastUpdated: 2026-12-18T19:17:08.178Z
 startTime: 2026-12-04T00:29:21.300Z
 generator: Upptime <https://github.com/upptime/upptime>
